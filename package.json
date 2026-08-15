@@ -1,0 +1,15 @@
+{
+  "name": "my-mern-memories-app",
+  "version": "1.0.0",
+  "description": "MERN Stack Memories Application",
+  "scripts": {
+    "start": "npm start --prefix server",
+    "server": "npm start --prefix server",
+    "client": "npm start --prefix client",
+    "dev": "concurrently \"npm start --prefix server\" \"npm run start --prefix client\"",
+    "build": "npm run build --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
